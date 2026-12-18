@@ -11,6 +11,8 @@ const requiredFiles = [
   'index.html.md',
   'rules/index.html.md',
   'privacy/index.html.md',
+  'smolowlfrend/privacy/index.html',
+  'smolowlfrend/privacy/index.html.md',
   '404.html',
 ]
 

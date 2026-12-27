@@ -24,7 +24,7 @@ import soloPractice from './assets/modern/solo-practice.avif'
 import adrenalineCard from './assets/cards/modern/adrenaline.avif'
 import backPedalCard from './assets/cards/modern/back_pedal.avif'
 import dashCard from './assets/cards/modern/dash.avif'
-import deployCard from './assets/cards/modern/deploy.avif'
+import activateCard from './assets/cards/modern/activate.avif'
 import freezeCard from './assets/cards/modern/freeze.avif'
 import marchCard from './assets/cards/modern/march.avif'
 import minefieldCard from './assets/cards/modern/minefield.avif'
@@ -74,7 +74,7 @@ const featuredCards = [
   { title: 'Retreat (-5)', shortTitle: 'Retreat', type: 'Move', image: retreatCard, fuelCost: 4, description: 'Move any eligible token 5 steps back.' },
   { title: 'Shield', shortTitle: 'Shield', type: 'Utility', image: shieldCard, fuelCost: 3, description: "Selected token can't be captured until your next turn." },
   { title: 'Switch', shortTitle: 'Switch', type: 'Utility', image: switchCard, fuelCost: 5, description: 'Swap places of your token and an enemy token.' },
-  { title: 'Activate', shortTitle: 'Activate', type: 'Utility', image: deployCard, fuelCost: 5, description: 'Bring 1 token out of your yard.' },
+  { title: 'Activate', shortTitle: 'Activate', type: 'Utility', image: activateCard, fuelCost: 5, description: 'Bring 1 token out of your yard.' },
   { title: 'Minefield', shortTitle: 'Minefield', type: 'Control', image: minefieldCard, fuelCost: 4, description: 'Drop a hidden mine on a cell.' },
   { title: 'Mirror Step', shortTitle: 'Mirror', type: 'Control', image: mirrorCard, fuelCost: 5, description: 'Selected enemy token moves opposite your direction on your next move.' },
   { title: 'U-Turn', shortTitle: 'U-Turn', type: 'Control', image: uturnCard, fuelCost: 3, description: 'Flip turn order. Play again.' },
@@ -239,11 +239,6 @@ function WebsiteHandCard({ card, loading = 'lazy' }) {
       <div className="website-hand-card-inner">
         <div className="website-hand-card-face website-hand-card-front">
           <img src={card.image} alt={`${card.title} card art`} loading={loading} />
-          <div className="hand-card-front-name" aria-hidden="true">
-            <span className="hand-card-front-name-outline">{card.title}</span>
-            <span className="hand-card-front-name-glow">{card.title}</span>
-            <span>{card.title}</span>
-          </div>
         </div>
         <div className="website-hand-card-face website-hand-card-back" aria-hidden="true">
           <img className="hand-card-back-art" src={card.image} alt={`${card.title} card background`} loading={loading} />
@@ -498,14 +493,14 @@ function Home() {
           </div>
           <div className="moment-grid">
             <article className="moment-card">
-              <img src={layTrapShot} alt="Minefield card selected while valid trap cells glow on the Unkind board." loading="lazy" />
+              <img src={layTrapShot} alt="Minefield card played with a blast effect over the Celestial Unkind board." loading="lazy" />
               <div>
                 <span>01</span>
                 <h3>Place a mine on the board.</h3>
               </div>
             </article>
             <article className="moment-card">
-              <img src={targetInRangeShot} alt="Enemy token in range after moving close to a hidden trap on the Unkind board." loading="lazy" />
+              <img src={targetInRangeShot} alt="Live Celestial Unkind match with the obsidian-gold die, bezeless cards, and player pill tags." loading="lazy" />
               <div>
                 <span>02</span>
                 <h3>They move into range.</h3>
@@ -624,19 +619,19 @@ function Home() {
         <section id="about" className="hero">
           <div className="hero-art">
             <figure className="phone-frame">
-              <img src={captureOpponent} alt="A live Unkind match with a card selected, opponent tokens threatened, and fuel at maximum." />
+              <img src={captureOpponent} alt="A live Celestial Unkind match with Ruin Path selected, the obsidian-gold die, and 10 of 12 fuel." />
             </figure>
             <figure className="hero-card hero-card-left">
-              <img src={switchShot} alt="A Switch card being played over the Unkind board." />
+              <img src={switchShot} alt="U-Turn card played with a purple turn-reversal arc over the Celestial Unkind board." />
             </figure>
             <figure className="hero-card hero-card-right">
-              <img src={triggerTrapShot} alt="A mine trigger message showing a token was eliminated." />
+              <img src={triggerTrapShot} alt="Freeze card played with frost crystal effects over the Celestial Unkind board." />
             </figure>
             <figure className="hero-card hero-card-top">
-              <img src={layTrapShot} alt="Minefield card selected with valid target cells highlighted on the Unkind board." loading="lazy" />
+              <img src={layTrapShot} alt="Minefield card played with a blast effect over the Celestial Unkind board." loading="lazy" />
             </figure>
             <figure className="hero-card hero-card-bottom">
-              <img src={targetInRangeShot} alt="Enemy token in range after moving close to a hidden trap on the Unkind board." loading="lazy" />
+              <img src={targetInRangeShot} alt="Live Celestial Unkind match with the obsidian-gold die, bezeless cards, and player pill tags." loading="lazy" />
             </figure>
           </div>
 

@@ -34,7 +34,6 @@ import nudgeForwardCard from './assets/cards/modern/nudge_forward.avif'
 import parasiteCard from './assets/cards/modern/parasite.avif'
 import retreatCard from './assets/cards/modern/retreat.avif'
 import ruinCard from './assets/cards/modern/ruin_path.avif'
-import sacrificeCard from './assets/cards/modern/sacrifice.avif'
 import shieldCard from './assets/cards/modern/shield.avif'
 import switchCard from './assets/cards/modern/switch.avif'
 import uturnCard from './assets/cards/modern/uturn.avif'
@@ -75,14 +74,13 @@ const featuredCards = [
   { title: 'Retreat (-5)', shortTitle: 'Retreat', type: 'Move', image: retreatCard, fuelCost: 4, description: 'Move any eligible token 5 steps back.' },
   { title: 'Shield', shortTitle: 'Shield', type: 'Utility', image: shieldCard, fuelCost: 3, description: "Selected token can't be captured until your next turn." },
   { title: 'Switch', shortTitle: 'Switch', type: 'Utility', image: switchCard, fuelCost: 5, description: 'Swap places of your token and an enemy token.' },
-  { title: 'Deploy', shortTitle: 'Deploy', type: 'Utility', image: deployCard, fuelCost: 5, description: 'Bring 1 token out of your yard.' },
+  { title: 'Activate', shortTitle: 'Activate', type: 'Utility', image: deployCard, fuelCost: 5, description: 'Bring 1 token out of your yard.' },
   { title: 'Minefield', shortTitle: 'Minefield', type: 'Control', image: minefieldCard, fuelCost: 4, description: 'Drop a hidden mine on a cell.' },
-  { title: 'Mirror Step', shortTitle: 'Mirror', type: 'Control', image: mirrorCard, fuelCost: 5, description: 'Selected enemy token moves opposite your direction on your next roll.' },
-  { title: 'U-Turn', shortTitle: 'U-Turn', type: 'Control', image: uturnCard, fuelCost: 5, description: 'Flip turn order. Play again.' },
-  { title: 'Freeze', shortTitle: 'Freeze', type: 'Control', image: freezeCard, fuelCost: 6, description: 'Skip the next player. Play again.' },
+  { title: 'Mirror Step', shortTitle: 'Mirror', type: 'Control', image: mirrorCard, fuelCost: 5, description: 'Selected enemy token moves opposite your direction on your next move.' },
+  { title: 'U-Turn', shortTitle: 'U-Turn', type: 'Control', image: uturnCard, fuelCost: 3, description: 'Flip turn order. Play again.' },
+  { title: 'Freeze', shortTitle: 'Freeze', type: 'Control', image: freezeCard, fuelCost: 3, description: 'Skip the next player. Play again.' },
   { title: 'Adrenaline', shortTitle: 'Adrenaline', type: 'Control', image: adrenalineCard, fuelCost: 6, description: 'Play now, then get one more bonus turn.' },
   { title: 'Warp Jump', shortTitle: 'Warp Jump', type: 'Chaos', image: warpCard, fuelCost: 8, description: 'Teleport close to home.' },
-  { title: 'Sacrifice', shortTitle: 'Sacrifice', type: 'Chaos', image: sacrificeCard, fuelCost: 9, description: 'Remove this token, bring out 2, then play again.' },
   { title: 'Ruin Path', shortTitle: 'Ruin Path', type: 'Chaos', image: ruinCard, fuelCost: 8, description: 'Safe and spawn cells are risky for 2 rounds.' },
   { title: 'Parasite', shortTitle: 'Parasite', type: 'Chaos', image: parasiteCard, fuelCost: 6, description: 'If your token is on an enemy start cell, steal their 6 rolls.' },
 ]
@@ -299,7 +297,7 @@ function CardFan({ cards = featuredCards.slice(0, 6), layoutIndex = 0, reduceMot
 const featuredCardFan = featuredCards.slice(6, 12)
 const extraCards = [
   ...featuredCards.slice(0, 6),
-  ...featuredCards.slice(12, 18),
+  ...featuredCards.slice(12),
 ]
 
 const homeJsonLd = {
@@ -349,7 +347,7 @@ const homeJsonLd = {
         PLAY_STORE_URL,
         'https://github.com/projektlyoon/ProjektLyoonAssetShowcase',
       ],
-      inLanguage: 'en',
+      inLanguage: ['en', 'de', 'hi'],
     },
     {
       '@type': 'ItemList',
@@ -550,7 +548,7 @@ function Home() {
                 type="button"
                 onClick={() => setShowMoreCards(true)}
               >
-                And 12 more ways to ruin a perfectly good turn.
+                And 11 more ways to ruin a perfectly good turn.
               </button>
             ) : null}
             {showMoreCards ? (

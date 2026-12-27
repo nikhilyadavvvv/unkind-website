@@ -7,7 +7,7 @@ const privacyJsonLd = {
   '@type': 'PrivacyPolicy',
   name: 'Privacy Policy for Unkind',
   url: 'https://www.projektlyoon.com/privacy',
-  dateModified: '2026-03-04',
+  dateModified: '2026-12-27',
   publisher: {
     '@type': 'Person',
     name: 'Nikhil Yadav',
@@ -24,9 +24,10 @@ const sections = [
         items: [
           'Display name',
           'Selected avatar',
-          'Theme and graphics preferences',
-          'Audio/settings preferences',
-          'Local game preferences (for example selected color)',
+          'Language and audio preferences',
+          'Card artwork preference (for example robot deck toggle)',
+          'Recent emoji/GIF reactions and a locally generated anonymous KLIPY customer ID',
+          'Local match history for up to your previous 10 completed matches',
         ],
         text: 'Unkind stores gameplay and settings data locally on your device, including:',
       },
@@ -36,13 +37,13 @@ const sections = [
           'Anonymous account identifier (Firebase UID)',
           'Display name and avatar selection',
           'Room/match data (room code, seat/color assignment, ready/start status)',
-          'Live game state and actions required for multiplayer gameplay',
+          'Live game state, actions, and short-lived in-game emoji/GIF reactions (up to 20 recent reactions, 15-second expiry)',
         ],
         text: 'When you use online matchmaking or friend rooms, Unkind uses Firebase services and processes:',
       },
       {
-        subheading: 'c) Service-provider technical data',
-        text: 'Our backend provider (Google Firebase) may process technical/network metadata needed to operate and secure the service (for example IP/device/network information), according to Firebase\'s own policies.',
+        subheading: 'c) Service-provider, diagnostics, and optional feature data',
+        text: 'Our backend provider (Google Firebase) may process technical/network metadata needed to operate and secure the service (for example IP/device/network information), as well as app diagnostics, analytics events (such as screen views and app startup), crash reports, performance traces, and App Check integrity signals when enabled. When you use GIF search or sharing in reactions, Unkind sends your query, locale, GIF share events, and an anonymous generated customer ID to KLIPY (api.klipy.com / static.klipy.com). When Global Arena backfills an open seat with a bot, the app requests generated bot display names from cuename.com (no personal player data is sent).',
       },
     ],
   },
@@ -54,7 +55,7 @@ const sections = [
       'Match players and create/join rooms',
       'Synchronize multiplayer game state in real time',
       'Save user settings/preferences',
-      'Operate and maintain core game functionality',
+      'Operate, secure, monitor stability, and maintain core game functionality',
     ],
   },
   {
@@ -63,6 +64,7 @@ const sections = [
       'Unkind does not use third-party advertising SDKs.',
       'Unkind does not use cross-app tracking for advertising.',
       'Unkind does not sell personal data.',
+      'Unkind uses Firebase Analytics, Crashlytics, and Performance Monitoring for app diagnostics, screen views, startup metrics, and crash reporting.',
     ],
   },
   {
@@ -75,7 +77,11 @@ const sections = [
   {
     heading: '5. Data Sharing',
     lead: 'We share data only with service providers required to run the app:',
-    bullets: ['Google Firebase (authentication and real-time multiplayer backend)'],
+    bullets: [
+      'Google Firebase (authentication, real-time multiplayer backend, analytics, crash reporting, performance monitoring, and App Check when enabled)',
+      'KLIPY (GIF search, delivery, and share reporting when you use in-game GIF reactions)',
+      'CueName (cuename.com, to generate random bot display names in public matchmaking lobbies)',
+    ],
     paragraphs: ['We do not share personal data with data brokers.'],
   },
   {
@@ -132,7 +138,7 @@ function Privacy() {
         <article className="policy-card">
           <h1>Privacy Policy for Unkind</h1>
           <p className="updated-line">
-            <strong>Last updated:</strong> March 4, 2026
+            <strong>Last updated:</strong> December 27, 2026
           </p>
           <p>
             This Privacy Policy describes how <strong>Nikhil Yadav</strong> ("we," "our," or "us") handles information in the <strong>Unkind</strong> mobile app.

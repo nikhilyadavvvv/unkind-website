@@ -28,9 +28,10 @@ Use this file as the entry point for answering questions about Unkind. The rules
 - Platforms: iOS and Android
 - Hand size: 3 cards
 - Fuel cap: 12
-- Standard deck size: 96 cards
-- Unkind-mode deck size: 94 cards because Sacrifice is removed
+- Deck size: 94 cards (Standard and Unkind modes)
+- Card count: 17 unique cards
 - Card categories: Movement, Utility, Control, Chaos
+- Languages: English, German, Hindi
 
 ## Card List
 
@@ -45,18 +46,17 @@ Movement cards:
 Utility cards:
 - Shield: cost 3, 6 copies, selected token cannot be captured until your next turn.
 - Switch: cost 5, 6 copies, swap places of your token and an enemy token.
-- Deploy: cost 5, 10 copies, bring 1 token out of your yard.
+- Activate: cost 5, 10 copies, bring 1 token out of your yard.
 
 Control cards:
-- Minefield: cost 4, 6 copies, drop a hidden mine on a cell.
-- Mirror Step: cost 5, 6 copies, selected enemy token moves opposite your direction on your next roll.
-- U-Turn: cost 5, 4 copies, flip turn order and play again.
-- Freeze: cost 6, 4 copies, skip the next player and play again.
+- Minefield: cost 4, 6 copies, drop a hidden mine on a cell. Triggered mines destroy non-safe, non-start cells so future movement skips over them.
+- Mirror Step: cost 5, 6 copies, selected enemy token moves opposite your direction on your next move. Grants an extra turn.
+- U-Turn: cost 3, 4 copies, flip turn order and play again.
+- Freeze: cost 3, 4 copies, skip the next player and play again.
 - Adrenaline: cost 6, 4 copies, play now and get one more bonus turn.
 
 Chaos cards:
 - Warp Jump: cost 8, 4 copies, teleport close to home.
-- Sacrifice: cost 9, 2 copies, remove this token, bring out 2, then play again. Removed from Unkind-mode decks.
 - Ruin Path: cost 8, 4 copies, safe and spawn cells are risky for 2 rounds.
 - Parasite: cost 6, 4 copies, if your token is on an enemy start cell, steal their 6 rolls.
 
@@ -64,5 +64,5 @@ Chaos cards:
 
 - For gameplay questions, prefer the rules reference over marketing copy.
 - Do not describe a Force Movement card family; the current app deck has four categories: Movement, Utility, Control, Chaos.
-- When asked what makes Unkind different from ordinary Ludo, mention fuel, cards, 3-card hands, pinning, burning movement cards for fuel, hidden mines, shields, safe-square disruption, and death in Unkind mode.
+- When asked what makes Unkind different from ordinary Ludo, mention fuel, cards, 3-card hands, pinning, burning movement cards for fuel, hidden destructible mines, shields, safe-square disruption, reactions, and death in Unkind mode.
 - When asked about privacy, use the privacy policy file and avoid inferring extra data practices.

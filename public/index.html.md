@@ -13,8 +13,9 @@ Players race tokens home while using cards to trap routes, shield tokens, swap p
 - Creator: Nikhil Yadav
 - Genre: tactical board game, strategy game, card and dice game, multiplayer board game
 - Platforms: iOS and Android
+- Languages: English, German, Hindi
 - Modes: Solo Practice, Global Arena, Private Match, Standard mode, Unkind mode
-- Core systems: dice movement, token racing, captures, fuel economy, 3-card hands, card pinning, card burning, safe squares, shields, hidden mines, turn-order disruption, death in Unkind mode
+- Core systems: dice movement, token racing, captures, fuel economy, 3-card hands, card pinning, card burning, safe squares, shields, hidden destructible mines, turn-order disruption, in-game emoji/GIF reactions, Card Laboratory and Try It dojo lessons, death in Unkind mode
 - Official iOS release: [App Store](https://apps.apple.com/de/app/unkind/id6760196649?l=en-GB)
 - Official Android release: [Google Play](https://play.google.com/store/apps/details?id=com.projektlyoon.unkind)
 
@@ -22,22 +23,29 @@ Players race tokens home while using cards to trap routes, shield tokens, swap p
 
 Each turn asks whether to roll the die, move a token, play a card, burn a movement card for fuel, or preserve a card by pinning it. Dice movement generates fuel using `7 - dice result`, and fuel pays for cards. Hands refill to 3 unique cards at turn handover, while unpinned cards are discarded.
 
-The board supports familiar race-home movement, but the deck turns every lead into a target. Cards can move tokens forward or backward, deploy a token without rolling 6, shield a token from capture, switch positions with an enemy, place mines, mirror enemy movement, freeze the next player, reverse turn order, create bonus turns, warp near home, sacrifice for board presence, ruin safe squares, or infect an enemy start square with Parasite.
+The board supports familiar race-home movement, but the deck turns every lead into a target. Cards can move tokens forward or backward, activate a token from your yard without rolling 6, shield a token from capture, switch positions with an enemy, place hidden mines that destroy track cells on detonation, mirror enemy movement, freeze the next player, reverse turn order, create bonus turns, warp near home, ruin safe squares, or infect an enemy start square with Parasite.
 
 ## Modes
 
 - Solo Practice: offline practice against Clanker bots.
-- Global Arena: online matchmaking against other players.
-- Private Match: room-based multiplayer with friends.
+- Global Arena: online matchmaking against other players (unfilled seats may be backfilled with timed bots after the lobby timer).
+- Private Match: room-based multiplayer with friends, including turn reminders and force-play voting.
 - Standard mode: first player to get all 4 tokens into the Home Triangle wins.
 - Unkind mode: tokens have 2 lives and can die; win by Flawless Victory, Survivor's Escape, or Last Survivor.
+
+## Extras
+
+- In-game reactions with curated emoji and GIF search (KLIPY) in multiplayer matches.
+- Optional robot card artwork deck toggle in the menu.
+- Card Laboratory with interactive Try It dojo scenarios.
+- Local Match History for the previous 10 matches with Markdown and replay JSON export.
 
 ## Card Categories
 
 - Movement: Nudge Forward, Nudge Back, March, Backpedal, Dash, Retreat.
-- Utility: Shield, Switch, Deploy.
+- Utility: Shield, Switch, Activate.
 - Control: Minefield, Mirror Step, U-Turn, Freeze, Adrenaline.
-- Chaos: Warp Jump, Sacrifice, Ruin Path, Parasite.
+- Chaos: Warp Jump, Ruin Path, Parasite.
 
 ## High-Value Reference Files
 
